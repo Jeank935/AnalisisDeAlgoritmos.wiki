@@ -3,7 +3,8 @@
 ## Índice  
 - [¿Qué son los algoritmos?](#qué-son-los-algoritmos)  
 - [Conceptos de algoritmia](#conceptos-de-algoritmia)  
-- [Análisis Empírico ](#análisis-empírico)  
+- [Análisis Empírico](#análisis-empírico)  
+- [Análisis Teórico](#análisis-teórico)  
 
 ---
 
@@ -16,63 +17,41 @@ Un Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a 
 ### EJEMPLO  
 Un ejemplo cuando se necesita calcular una secuencia de números en orden creciente:  
 ![image](https://github.com/user-attachments/assets/c523828f-facc-4446-b3db-dc6a6cc53d5d)  
+
 ## ¿Qué es una instancia?  
 Una instancia de un problema consiste en la entrada (que satisface las restricciones impuestas en el enunciado del problema) necesaria para calcular una solución al problema.  
 
 ---
+
 ## Conceptos de algoritmia  
-La algoritmia estudia las propiedades de los algoritmos y nos ayuda a
-elegir la solución más adecuada en cada situación.  
+La algoritmia estudia las propiedades de los algoritmos y nos ayuda a elegir la solución más adecuada en cada situación.  
 - En muchos casos, una buena elección ahorra tiempo y dinero.  
-- En algunos casos, una buena elección marca la diferencia entre poder
-resolver un problema y no poder hacerlo.  
-Por ejemplo dentro de otros paises existen diferentes tipos de resolucion al momento de mulitplicar dos numeros enteros, en **Ecuador** las realizamos de la siguiente manera<br>
-![image](https://github.com/user-attachments/assets/e180ba8d-0e23-45a2-9fde-12c7ef6be197)<br>
-**Sin embargo en inglaterra:**<br>
-![image](https://github.com/user-attachments/assets/17fc467c-5861-40c0-aa2d-2a4f5b9bbee6)<br>
-### El proceso cambia mas el resultado es **el mismo **<br>
-Ahora bajo este ejemplo podemos llegar a decir que para problemas baiscos pueden haber o crearse **MUCHAS SOLUCIONES**
+- En algunos casos, una buena elección marca la diferencia entre poder resolver un problema y no poder hacerlo.  
+
+Por ejemplo, dentro de otros países existen diferentes tipos de resolución al momento de multiplicar dos números enteros. En **Ecuador** las realizamos de la siguiente manera:  
+![image](https://github.com/user-attachments/assets/e180ba8d-0e23-45a2-9fde-12c7ef6be197)  
+
+**Sin embargo, en Inglaterra:**  
+![image](https://github.com/user-attachments/assets/17fc467c-5861-40c0-aa2d-2a4f5b9bbee6)  
+
+### El proceso cambia, pero el resultado es **el mismo**  
+Ahora, bajo este ejemplo, podemos llegar a decir que para problemas básicos pueden haber o crearse **MUCHAS SOLUCIONES**.  
 
 ---
-## Análisis Empírico 
-El análisis empírico evalúa el rendimiento de un algoritmo ejecutándolo en datos reales (en lugar de solo análisis teórico)
-### Ejemplo
+
+## Análisis Empírico  
+El análisis empírico evalúa el rendimiento de un algoritmo ejecutándolo en datos reales (en lugar de solo análisis teórico).  
+
+### Ejemplo  
 ```java
 public static long Suma(long n) {
-    // Registra el tiempo de inicio en milisegundos
     long Inicio = System.currentTimeMillis();
-    
     long Resultado = 0;
     for (long i = 1; i < n; i++) {
-        Resultado += i; // Suma acumulativa
+        Resultado += i;
     }
-    
-    // Registra el tiempo de finalización y calcula la diferencia
     long Final = System.currentTimeMillis();
     long Total = Final - Inicio;
-    
-    // Imprime el tiempo de ejecución en milisegundos
     System.out.println("Tiempo: " + Total + " ms");
-    
     return Resultado;
 }
-```
-
-### Explicación:
-1. **Medición de Tiempo**:  
-   - Usa `System.currentTimeMillis()` para medir el tiempo antes y después del bucle.  
-   - La diferencia (`Final - Inicio`) da el tiempo total en milisegundos.
-
-2. **Lógica de Suma**:  
-   - Suma todos los números desde `1` hasta `n-1` (por la condición `i < n`).  
-   - Ejemplo: Si `n = 5`, suma `1 + 2 + 3 + 4 = 10`.
-
-3. **Salida**:  
-   - Imprime el tiempo de ejecución en la consola.  
-   - Retorna el resultado de la suma.  
-
-Ahora que conocemos que es el análisis empírico mencionare algunas desventajas del mismo  
-• Desventajas:  
-✦ Es necesario implementar el algoritmo  
-✦ Los resultados pueden no ser indicativos para otras entradas  
-✦ Se requiere del mismo entorno para comparar dos algoritmos  
