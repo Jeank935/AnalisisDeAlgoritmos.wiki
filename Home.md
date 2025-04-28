@@ -2,7 +2,7 @@
 
 ## Índice  
 - [¿Qué son los algoritmos?](#qué-son-los-algoritmos)  
-- [¿Qué es una instancia?](#qué-es-una-instancia)  
+- [Conceptos de algoritmia](#conceptos-de-algoritmia)  
 
 ---
 
@@ -15,8 +15,8 @@ Un Algoritmo es un conjunto de reglas para efectuar algún cálculo, bien sea a 
 ### EJEMPLO  
 Un ejemplo cuando se necesita calcular una secuencia de números en orden creciente:  
 ![image](https://github.com/user-attachments/assets/c523828f-facc-4446-b3db-dc6a6cc53d5d)  
-
----
-
 ## ¿Qué es una instancia?  
 Una instancia de un problema consiste en la entrada (que satisface las restricciones impuestas en el enunciado del problema) necesaria para calcular una solución al problema.  
+
+---
+Conceptos de algoritmia
