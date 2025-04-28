@@ -19,4 +19,4 @@ Un ejemplo cuando se necesita calcular una secuencia de números en orden crecie
 Una instancia de un problema consiste en la entrada (que satisface las restricciones impuestas en el enunciado del problema) necesaria para calcular una solución al problema.  
 
 ---
-Conceptos de algoritmia
+## Conceptos de algoritmia
