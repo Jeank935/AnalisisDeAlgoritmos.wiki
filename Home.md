@@ -3,6 +3,7 @@
 ## Índice  
 - [¿Qué son los algoritmos?](#qué-son-los-algoritmos)  
 - [Conceptos de algoritmia](#conceptos-de-algoritmia)  
+- [Análisis Empírico ](#análisis-empírico )  
 
 ---
 
@@ -31,4 +32,7 @@ Por ejemplo dentro de otros paises existen diferentes tipos de resolucion al mom
 ![image](https://github.com/user-attachments/assets/17fc467c-5861-40c0-aa2d-2a4f5b9bbee6)<br>
 ### El proceso cambia mas el resultado es **el mismo **<br>
 Ahora bajo este ejemplo podemos llegar a decir que para problemas baiscos pueden haber o crearse **MUCHAS SOLUCIONES**
+---
+## Análisis Empírico 
+El análisis empírico evalúa el rendimiento de un algoritmo ejecutándolo en datos reales (en lugar de solo análisis teórico)
 
