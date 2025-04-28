@@ -19,4 +19,10 @@ Un ejemplo cuando se necesita calcular una secuencia de números en orden crecie
 Una instancia de un problema consiste en la entrada (que satisface las restricciones impuestas en el enunciado del problema) necesaria para calcular una solución al problema.  
 
 ---
-## Conceptos de algoritmia
+## Conceptos de algoritmia  
+Es una ciencia que permite evaluar el efecto de factores externos sobre los algoritmos en si indica la forma de crear un nuevo algoritmos bajo una tarea en concreto, por ejemplo dentro de otros paises existen diferentes tipos de resolucion al momento de mulitplicar dos numeros enteros, en Ecuador las realizamos de la siguiente manera
+![image](https://github.com/user-attachments/assets/e180ba8d-0e23-45a2-9fde-12c7ef6be197)
+sin embargo en inglaterra:
+![image](https://github.com/user-attachments/assets/17fc467c-5861-40c0-aa2d-2a4f5b9bbee6)
+el proceso cambia mas el resultado es el mismo 
+
