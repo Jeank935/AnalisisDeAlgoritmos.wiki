@@ -34,7 +34,39 @@ Por ejemplo dentro de otros paises existen diferentes tipos de resolucion al mom
 Ahora bajo este ejemplo podemos llegar a decir que para problemas baiscos pueden haber o crearse **MUCHAS SOLUCIONES**
 
 ---
-
 ## Análisis Empírico 
 El análisis empírico evalúa el rendimiento de un algoritmo ejecutándolo en datos reales (en lugar de solo análisis teórico)
+### Ejemplo
+```java
+public static long Suma(long n) {
+    // Registra el tiempo de inicio en milisegundos
+    long Inicio = System.currentTimeMillis();
+    
+    long Resultado = 0;
+    for (long i = 1; i < n; i++) {
+        Resultado += i; // Suma acumulativa
+    }
+    
+    // Registra el tiempo de finalización y calcula la diferencia
+    long Final = System.currentTimeMillis();
+    long Total = Final - Inicio;
+    
+    // Imprime el tiempo de ejecución en milisegundos
+    System.out.println("Tiempo: " + Total + " ms");
+    
+    return Resultado;
+}
+```
 
+### Explicación:
+1. **Medición de Tiempo**:  
+   - Usa `System.currentTimeMillis()` para medir el tiempo antes y después del bucle.  
+   - La diferencia (`Final - Inicio`) da el tiempo total en milisegundos.
+
+2. **Lógica de Suma**:  
+   - Suma todos los números desde `1` hasta `n-1` (por la condición `i < n`).  
+   - Ejemplo: Si `n = 5`, suma `1 + 2 + 3 + 4 = 10`.
+
+3. **Salida**:  
+   - Imprime el tiempo de ejecución en la consola.  
+   - Retorna el resultado de la suma.
