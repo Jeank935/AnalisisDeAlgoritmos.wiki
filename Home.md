@@ -20,9 +20,15 @@ Una instancia de un problema consiste en la entrada (que satisface las restricci
 
 ---
 ## Conceptos de algoritmia  
-Es una ciencia que permite evaluar el efecto de factores externos sobre los algoritmos en si indica la forma de crear un nuevo algoritmos bajo una tarea en concreto, por ejemplo dentro de otros paises existen diferentes tipos de resolucion al momento de mulitplicar dos numeros enteros, en **Ecuador** las realizamos de la siguiente manera<br>
+La algoritmia estudia las propiedades de los algoritmos y nos ayuda a
+elegir la solución más adecuada en cada situación.  
+- En muchos casos, una buena elección ahorra tiempo y dinero.  
+- En algunos casos, una buena elección marca la diferencia entre poder
+resolver un problema y no poder hacerlo.  
+Por ejemplo dentro de otros paises existen diferentes tipos de resolucion al momento de mulitplicar dos numeros enteros, en **Ecuador** las realizamos de la siguiente manera<br>
 ![image](https://github.com/user-attachments/assets/e180ba8d-0e23-45a2-9fde-12c7ef6be197)<br>
 **Sin embargo en inglaterra:**<br>
 ![image](https://github.com/user-attachments/assets/17fc467c-5861-40c0-aa2d-2a4f5b9bbee6)<br>
-### el proceso cambia mas el resultado es el mismo <br>
+### El proceso cambia mas el resultado es **el mismo **<br>
+Ahora bajo este ejemplo podemos llegar a decir que para problemas baiscos pueden haber o crearse **MUCHAS SOLUCIONES**
 
