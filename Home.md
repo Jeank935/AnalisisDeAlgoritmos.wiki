@@ -4,6 +4,7 @@
 - [¿Qué son los algoritmos?](#qué-son-los-algoritmos)  
 - [Conceptos de algoritmia](#conceptos-de-algoritmia)  
 - [Análisis Empírico ](#análisis-empírico)  
+- [Análisis teórico de algoritmos](#análisis-teórico-de-algoritmos)
 
 ---
 
@@ -76,3 +77,19 @@ Ahora que conocemos que es el análisis empírico mencionare algunas desventajas
 ✦ Es necesario implementar el algoritmo  
 ✦ Los resultados pueden no ser indicativos para otras entradas  
 ✦ Se requiere del mismo entorno para comparar dos algoritmos
+---
+## Análisis teórico de algoritmos
+Evaluar matemáticamente el rendimiento de algoritmos (tiempo/espacio) en función del tamaño de entrada (
+n
+n).  
+
+Métricas clave:  
+
+Tiempo de ejecución (
+T
+(
+n
+)
+T(n)): Número de operaciones primitivas.  
+
+Principio de invariancia: Implementaciones distintas difieren solo por una constante multiplicativa.
