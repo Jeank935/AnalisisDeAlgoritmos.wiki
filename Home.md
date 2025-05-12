@@ -104,17 +104,5 @@ Demostraciones matemáticas
 
 Por contradicción: Ejemplo: demostración de infinitud de números primos (Euclides).
 
-Por inducción: Ejemplo: suma de los primeros 
-n
-n naturales (
-n
-(
-n
-+
-1
-)
-2
-2
-n(n+1)
-​
- ).
+Por inducción: Ejemplo:  
+![image](https://github.com/user-attachments/assets/41555d64-a466-43d4-bd05-98c4170e0fd2)
