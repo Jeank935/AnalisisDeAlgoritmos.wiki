@@ -114,6 +114,8 @@ def suma_gauss(n):
 ```
 ---
 ## Ejercicio Java  
+![image](https://github.com/user-attachments/assets/a18713b0-b09b-4fc4-985b-45a2ee479061)  
+
 ```java
 public class MergeAlgorithm {
 
