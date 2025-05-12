@@ -5,6 +5,7 @@
 - [Conceptos de algoritmia](#conceptos-de-algoritmia)  
 - [Análisis Empírico ](#análisis-empírico)  
 - [Análisis teórico de algoritmos](#análisis-teórico-de-algoritmos)
+- [Ejercicio Java](#ejercicio-java)  
 
 ---
 
@@ -111,3 +112,5 @@ Demostraciones matemáticas
 def suma_gauss(n):
     return n * (n + 1) // 2  # O(1)
 ```
+---
+## Ejercicio Java
