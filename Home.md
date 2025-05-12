@@ -107,6 +107,7 @@ Demostraciones matemáticas
 
 **Por inducción:** Ejemplo:  
 ![image](https://github.com/user-attachments/assets/41555d64-a466-43d4-bd05-98c4170e0fd2)
+## EJERCICIO EN PYTHON
 ```java
 # Suma de 1 a n (Gauss)
 def suma_gauss(n):
