@@ -5,7 +5,8 @@
 - [Conceptos de algoritmia](#conceptos-de-algoritmia)  
 - [Análisis Empírico ](#análisis-empírico)  
 - [Análisis teórico de algoritmos](#análisis-teórico-de-algoritmos)
-- [Ejercicio Java](#ejercicio-java)  
+- [Ejercicio Java](#ejercicio-java)
+- [Notaciones](#notaciones)  
 
 ---
 
@@ -189,3 +190,5 @@ public class MergeAlgorithm {
     }
 }
 ```
+---
+## Notaciones
