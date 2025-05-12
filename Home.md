@@ -95,14 +95,14 @@ T(n)): Número de operaciones primitivas.
 Principio de invariancia: Implementaciones distintas difieren solo por una constante multiplicativa.  
 ### Tipos de análisis  
 
-Caso peor: Máximo tiempo posible (ej: ordenar un arreglo en orden inverso).  
+**Caso peor:** Máximo tiempo posible (ej: ordenar un arreglo en orden inverso).  
 
-Caso mejor: Mínimo tiempo (ej: arreglo ya ordenado).  
+**Caso mejor:** Mínimo tiempo (ej: arreglo ya ordenado).  
 
-Caso promedio: Tiempo esperado para entradas aleatorias.  
+**Caso promedio:** Tiempo esperado para entradas aleatorias.  
 Demostraciones matemáticas
 
-Por contradicción: Ejemplo: demostración de infinitud de números primos (Euclides).
+**Por contradicción:** Ejemplo: demostración de infinitud de números primos (Euclides).
 
-Por inducción: Ejemplo:  
+**Por inducción:** Ejemplo:  
 ![image](https://github.com/user-attachments/assets/41555d64-a466-43d4-bd05-98c4170e0fd2)
