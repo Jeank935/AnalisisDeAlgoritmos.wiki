@@ -1,4 +1,20 @@
+# Análisis de Complejidad Algorítmica (n=5)
 
+## Procedimiento `misterio`
+
+### Código
+```pascal
+procedure misterio(n: integer)
+var
+    contador, i, j, k : integer
+begin
+    contador := 0
+    for i := 1 to n-1 do
+        for j := i+1 to n do
+            for k := 1 to j do
+                contador := contador + 1
+end
+```
 <p class=MsoNormal><b>Prueba de Escritorio (n=5)<o:p></o:p></b></p>
 
 
