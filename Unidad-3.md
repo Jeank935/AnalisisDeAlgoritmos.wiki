@@ -994,21 +994,22 @@ ul
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-<p class=MsoNormal><b># Análisis de Complejidad Algorítmica (n=5)</b><o:p></o:p></p>
+# Análisis de Complejidad Algorítmica (n=5)
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+## Procedimiento `misterio`
 
-<p class=MsoNormal><b>## Procedimiento `misterio`</b><o:p></o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><b>### Código</b><o:p></o:p></p>
-
-<p class=MsoNormal>```pascal<o:p></o:p></p>
-
-<p class=MsoNormal>procedure misterio(n: integer)<o:p></o:p></p>
-
-<p class=MsoNormal>var<o:p></o:p></p>
+### Código
+```pascal
+procedure misterio(n: integer)
+var
+    contador, i, j, k : integer
+begin
+    contador := 0
+    for i := 1 to n-1 do
+        for j := i+1 to n do
+            for k := 1 to j do
+                contador := contador + 1
+end
 
 <p class=MsoNormal><span style='mso-spacerun:yes'>    </span>contador, i, j, k
 : integer<o:p></o:p></p>
