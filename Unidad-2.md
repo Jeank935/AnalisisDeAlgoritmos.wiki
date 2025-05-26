@@ -18,7 +18,7 @@ El lenguaje de programación, copilador, etc.
 
 ¿Qué tan rápido crece una función con el tamaño de su entrada? (tasa de crecimiento)  
 ### EJEMPLO VISTO EN CLASE    
-![image](https://github.com/user-attachments/assets/3cc57c41-b55e-4eed-a012-0b3dd1550100)  
+
 ![image](https://github.com/user-attachments/assets/4352c40e-d150-4f53-a60c-bf837b7a10ce)   
 ## TALLER CLASE  
 ![WhatsApp Image 2025-05-25 at 23 27 04](https://github.com/user-attachments/assets/7a628c80-7316-46f9-9dc4-226ff828a3e7)
@@ -33,7 +33,8 @@ El lenguaje de programación, copilador, etc.
 Un algoritmo que recorre una lista de <code data-start="627" data-end="630">n</code> elementos tiene un tiempo de ejecución de orden <code data-start="679" data-end="685">O(n)</code>.</p>
 <p data-start="688" data-end="912">📷 <strong data-start="691" data-end="711">Ejemplo gráfico:</strong><br>
 <br data-start="791" data-end="794">
-<em data-start="794" data-end="912">(Esta imagen muestra varias curvas de crecimiento, representando diferentes órdenes como O(1), O(log n), O(n), etc.)</em></p>
+<em data-start="794" data-end="912">  
+![image](https://github.com/user-attachments/assets/3cc57c41-b55e-4eed-a012-0b3dd1550100)  </em></p>
 <hr data-start="914" data-end="917">
 <h2 data-start="919" data-end="947">🔹 2.2 Notación Omega (Ω)</h2>
 <p data-start="949" data-end="1050">Se utiliza para describir el <strong data-start="978" data-end="992">mejor caso</strong> posible de un algoritmo, es decir, el crecimiento mínimo.</p>
