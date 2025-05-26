@@ -3,6 +3,10 @@
 - [TALLER CLASE](#taller-clase)  
 - [Practica Excel ](#practica-excel)  
 ---
+## RESUMEN INFOGRAFIA  
+![ChatGPT Image 25 may 2025, 11_42_23 p m](https://github.com/user-attachments/assets/80771eb5-90d9-46c0-b8ac-a0cc1eca5dbc)  
+
+---
 ## Notaciones
 ---
 # Notacion Asintotica  
