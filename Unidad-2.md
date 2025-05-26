@@ -34,7 +34,7 @@ Un algoritmo que recorre una lista de <code data-start="627" data-end="630">n</c
 <p data-start="688" data-end="912">📷 <strong data-start="691" data-end="711">Ejemplo gráfico:</strong><br>
 <br data-start="791" data-end="794">
 <em data-start="794" data-end="912">  
-![image](https://github.com/user-attachments/assets/3cc57c41-b55e-4eed-a012-0b3dd1550100)  </em></p>
+![image]()  </em></p>
 <hr data-start="914" data-end="917">
 <h2 data-start="919" data-end="947">🔹 2.2 Notación Omega (Ω)</h2>
 <p data-start="949" data-end="1050">Se utiliza para describir el <strong data-start="978" data-end="992">mejor caso</strong> posible de un algoritmo, es decir, el crecimiento mínimo.</p>
