@@ -34,9 +34,7 @@ i | j | k (iteraciones) | contador += | Total acumulado
 
 
 <!--EndFragment-->
-</body>
 
-</html>  
 ```pascal
 procedure prod_mat(n: integer)
 var
