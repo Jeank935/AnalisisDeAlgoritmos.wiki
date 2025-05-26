@@ -76,10 +76,10 @@ public static long Suma(long n) {
    - Retorna el resultado de la suma.  
 
 Ahora que conocemos que es el análisis empírico mencionare algunas desventajas del mismo  
-**• Desventajas:  **
-✦ Es necesario implementar el algoritmo  
-✦ Los resultados pueden no ser indicativos para otras entradas  
-✦ Se requiere del mismo entorno para comparar dos algoritmos
+Desventajas:   
+Es necesario implementar el algoritmo  
+Los resultados pueden no ser indicativos para otras entradas  
+Se requiere del mismo entorno para comparar dos algoritmos   
 ---
 ## Análisis teórico de algoritmos
 Evaluar matemáticamente el rendimiento de algoritmos (tiempo/espacio) en función del tamaño de entrada (
