@@ -37,3 +37,16 @@ i | j | k (iteraciones) | contador += | Total acumulado
 </body>
 
 </html>
+```pascal
+procedure prod_mat(n: integer)
+var
+    i, j, k: integer
+begin
+    for i := 1 to n do
+        for j := 1 to n do begin
+            C[i, j] := 0
+            for k := 1 to n do
+                C[i, j] := C[i, j] + A[i, k] * B[k, j]
+        end
+end
+```
