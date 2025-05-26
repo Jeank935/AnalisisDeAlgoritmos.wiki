@@ -1,6 +1,7 @@
 ## INDICE
 - [Notaciones](#notaciones)  
 - [TALLER CLASE](#taller-clase)  
+- [Practica Excel ](#practica-excel)  
 ---
 ## Notaciones
 ---
@@ -54,3 +55,5 @@ Peor caso → O(n²)
 Caso promedio → Θ(n log n)  
 
 Este tipo de análisis es útil para algoritmos como QuickSort, donde la eficiencia depende de cómo se elija el pivote.  
+## Practica Excel    
+https://docs.google.com/spreadsheets/d/1DTF36jCmSpZDtngCCGA9OWBgHrHOUe-OWxGIfEJq2TQ/edit?usp=sharing  
