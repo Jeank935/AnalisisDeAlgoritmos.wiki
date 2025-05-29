@@ -2,7 +2,7 @@ En este repositorio encontrara informacion sobre el analisis de algoritmos, con 
 ## Índice de páginas de la Wiki
 Aquí tienes un listado completo de todas las páginas disponibles en esta wiki:
 
-- [REPOSITORIO](/Jeank935/Analisis/wiki/REPOSITORIO) - Página principal
+- [REPOSITORIO](https://github.com/Jeank935/AnalisisDeAlgoritmos/wiki/REPOSITORIO) - Página principal
 - [Taller Algoritmo](/Jeank935/Analisis/wiki/Taller-Algoritmo)
 - [Taller Recurrencies](/Jeank935/Analisis/wiki/Taller-Recurrencies)
 - [Taller Regla Limite](/Jeank935/Analisis/wiki/Taller-Regla-Limite)
