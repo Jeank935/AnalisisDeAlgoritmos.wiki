@@ -1,1 +1,13 @@
 En este repositorio encontrara informacion sobre el analisis de algoritmos, con practicas hechas en excel, java y python, este repositorio busca aplicar el conocimiento sobre la materia ademas de brindar informacion resumida y clave sobre cada uno de los temas tratados en Clase
+## Índice de páginas de la Wiki
+Aquí tienes un listado completo de todas las páginas disponibles en esta wiki:
+
+- [REPOSITORIO](/Jeank935/Analisis/wiki/REPOSITORIO) - Página principal
+- [Taller Algoritmo](/Jeank935/Analisis/wiki/Taller-Algoritmo)
+- [Taller Recurrencies](/Jeank935/Analisis/wiki/Taller-Recurrencies)
+- [Taller Regla Limite](/Jeank935/Analisis/wiki/Taller-Regla-Limite)
+- [Unidad 1](/Jeank935/Analisis/wiki/Unidad-1)
+- [Unidad 2](/Jeank935/Analisis/wiki/Unidad-2)
+- [Unidad 3](/Jeank935/Analisis/wiki/Unidad-3)
+
+---
