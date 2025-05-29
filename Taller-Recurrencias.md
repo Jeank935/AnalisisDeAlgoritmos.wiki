@@ -53,7 +53,7 @@ con condiciones iniciales:
 =
 1
 F(0)=0,F(1)=1  
-## 📐 Ecuación General     
+## Ecuación General     
  (Fórmula Cerrada) 
 La ecuación general para la sucesión de Fibonacci se obtiene resolviendo la recurrencia mediante técnicas algebraicas:
 
