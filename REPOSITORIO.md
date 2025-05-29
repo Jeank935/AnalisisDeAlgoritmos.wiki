@@ -4,7 +4,7 @@ Aquí tienes un listado completo de todas las páginas disponibles en esta wiki:
 
 - [REPOSITORIO](https://github.com/Jeank935/AnalisisDeAlgoritmos/wiki/REPOSITORIO) - Página principal
 - [Taller Algoritmo](https://github.com/Jeank935/AnalisisDeAlgoritmos/wiki/Taller-Algoritmo)
-- [Taller Recurrencies](/Jeank935/Analisis/wiki/Taller-Recurrencies)
+- [Taller Recurrencies](https://github.com/Jeank935/AnalisisDeAlgoritmos/wiki/Taller-Recurrencias)
 - [Taller Regla Limite](/Jeank935/Analisis/wiki/Taller-Regla-Limite)
 - [Unidad 1](/Jeank935/Analisis/wiki/Unidad-1)
 - [Unidad 2](/Jeank935/Analisis/wiki/Unidad-2)
