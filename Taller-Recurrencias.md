@@ -34,101 +34,25 @@ public class Fibonacci {
 ```
 # Identificación de la Recurrencia
 # La secuencia de Fibonacci se define mediante la siguiente relación de recurrencia:
+F(n)=F(n−1)+F(n−2)
+con condiciones iniciales:
 
-### 𝐹
-### (
-### 𝑛
-### )
-### =
-### 𝐹
-### (
-### 𝑛
-### −
-### 1
-### )
-### +
-### 𝐹
-### (
-### 𝑛
-### −
-### 2
-### )
-# F(n)=F(n−1)+F(n−2)
-# con condiciones iniciales:
-
-### 𝐹
-### (
-### 0
-### )
-### =
-### 0
-### ,
-### 𝐹
-### (
-### 1
-### )
-### =
-### 1
-# F(0)=0,F(1)=1
-# 📐 Ecuación General (Fórmula Cerrada)
-# La ecuación general para la sucesión de Fibonacci se obtiene resolviendo la recurrencia mediante técnicas algebraicas:
-
-### 𝐹
-### (
-### 𝑛
-### )
-### =
-### 𝜑
-### 𝑛
-### −
-### 𝜓
-### 𝑛
-### 5
-### F(n)= 
-### 5
-### ​
-###  
-### φ 
-### n
-###  −ψ 
-### n
-###  
-### ​
-###  
-# donde:
-
-### 𝜑
-### =
-### 1
-### +
-### 5
-### 2
-### φ= 
-### 2
-### 1+ 
-### 5
-### ​
-###  
-### ​
-###   (número áureo)
-
-### 𝜓
-### =
-### 1
-### −
-### 5
-### 2
-### ψ= 
-### 2
-### 1− 
-### 5
-​
- 
-​
- 
-
-# 📎 Demostración por Inducción
-# Queremos demostrar que:
+𝐹
+(
+0
+)
+=
+0
+,
+𝐹
+(
+1
+)
+=
+1
+F(0)=0,F(1)=1
+📐 Ecuación General (Fórmula Cerrada)
+La ecuación general para la sucesión de Fibonacci se obtiene resolviendo la recurrencia mediante técnicas algebraicas:
 
 𝐹
 (
@@ -151,9 +75,66 @@ n
 n
  
 ​
+ 
+donde:
 
-# Base de la inducción:
-# Para 
+𝜑
+=
+1
++
+5
+2
+φ= 
+2
+1+ 
+5
+​
+ 
+​
+  (número áureo)
+
+𝜓
+=
+1
+−
+5
+2
+ψ= 
+2
+1− 
+5
+​
+ 
+​
+ 
+
+📎 Demostración por Inducción
+Queremos demostrar que:
+
+𝐹
+(
+𝑛
+)
+=
+𝜑
+𝑛
+−
+𝜓
+𝑛
+5
+F(n)= 
+5
+​
+ 
+φ 
+n
+ −ψ 
+n
+ 
+​
+ 
+Base de la inducción:
+Para 
 𝑛
 =
 0
@@ -194,11 +175,11 @@ F(0)=
 1−1
 ​
  =0
-# Para 
-# 𝑛
-# =
-# 1
-# n=1:
+Para 
+𝑛
+=
+1
+n=1:
 
 𝐹
 (
@@ -235,10 +216,10 @@ F(1)=
 φ−ψ
 ​
  =1
-# Ambas bases se cumplen.
+Ambas bases se cumplen.
 
-# Paso inductivo:
-# Supongamos que se cumple para 
+Paso inductivo:
+Supongamos que se cumple para 
 𝑛
 =
 𝑘
@@ -300,7 +281,7 @@ k−1
  
 ​
  
-# Entonces:
+Entonces:
 
 𝐹
 (
@@ -404,7 +385,8 @@ k−1
 ψ).
 
 Por lo tanto, la fórmula se cumple para todo 
-### 𝑛
-### ≥
-### 0
-### n≥0.
+𝑛
+≥
+0
+n≥0.
+
