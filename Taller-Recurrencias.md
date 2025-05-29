@@ -1,7 +1,7 @@
 # Codificar el algoritmo de Fibonacci  
 - [Identifición de la Recurrencia](#identificación-de-la-recurrencia)  
 - [Ecuación General](#ecuación-general)  
-
+- [Demostración](#demostración)  
 ### Obtener la ecuación general  
 ### Demostrar
 # CODIGO
@@ -109,9 +109,8 @@ donde:
 ​
  
 ​
- 
-
-📎 Demostración por Inducción
+##  Demostración  
+ Demostración por Inducción
 Queremos demostrar que:
 
 𝐹
