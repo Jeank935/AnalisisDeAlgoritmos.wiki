@@ -1,6 +1,6 @@
 # Codificar el algoritmo de Fibonacci  
 - [Identifición de la Recurrencia](#identificación-de-la-recurrencia)  
-- [📐 Ecuación General](#📐-ecuación-general)  
+- [Ecuación General](#ecuación-general)  
 
 ### Obtener la ecuación general  
 ### Demostrar
