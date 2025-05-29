@@ -404,7 +404,7 @@ k−1
 ψ).
 
 Por lo tanto, la fórmula se cumple para todo 
-𝑛
-≥
-0
-n≥0.
+### 𝑛
+### ≥
+### 0
+### n≥0.
