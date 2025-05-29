@@ -1,5 +1,5 @@
 # Codificar el algoritmo de Fibonacci  
-### Identificar las recurrencias  
+- [Identifición de la Recurrencia](#identificación-de-la-recurrencia)  
 ### Obtener la ecuación general  
 ### Demostrar
 # CODIGO
@@ -32,7 +32,7 @@ public class Fibonacci {
 }
 
 ```
-# Identificación de la Recurrencia
+##  Identificación de la Recurrencia
 # La secuencia de Fibonacci se define mediante la siguiente relación de recurrencia:
 F(n)=F(n−1)+F(n−2)
 con condiciones iniciales:
