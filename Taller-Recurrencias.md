@@ -1,9 +1,10 @@
 # Codificar el algoritmo de Fibonacci  
+### Identifición de la Recurrencia
+### Obtener la ecuación general  
+### Demostrar
 - [Identifición de la Recurrencia](#identificación-de-la-recurrencia)  
 - [Ecuación General](#ecuación-general)  
 - [Demostración](#demostración)  
-### Obtener la ecuación general  
-### Demostrar
 # CODIGO
 ```java
 public class Fibonacci {
