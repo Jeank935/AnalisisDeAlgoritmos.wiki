@@ -1,0 +1,1 @@
+En este repositorio encontrara informacion sobre el analisis de algoritmos, con practicas hechas en excel, java y python, este repositorio busca aplicar el conocimiento sobre la materia ademas de brindar informacion resumida y clave sobre cada uno de los temas tratados en Clase
