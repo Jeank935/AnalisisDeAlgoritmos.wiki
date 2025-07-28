@@ -20,6 +20,9 @@ Pueden fallar con una pequeña probabilidad.
 Repetir la ejecución puede aumentar la probabilidad de éxito.
 
 Son más rápidos, pero no garantizan siempre la respuesta correcta.
+  
+<img width="315" height="160" alt="image" src="https://github.com/user-attachments/assets/3b6e3266-bd28-46b2-829e-8be655b96ca9" />
+  
 
 ### 4. Problemas y Características
 Aceptan errores o bucles si su probabilidad es baja.
