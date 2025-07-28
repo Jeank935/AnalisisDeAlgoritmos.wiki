@@ -59,3 +59,60 @@ Aplica técnicas de divide y vencerás para combinar submatrices.
 Aplicación del paradigma divide y vencerás al problema de calcular potencias de manera eficiente. Se muestra cómo reducir el número de multiplicaciones mediante exponenciación binaria:
 
 Exponenciación rápida con complejidad O(log n).
+# JAVA TALLERES
+```java
+public class MergeSort {
+
+    // Método principal que ordena el arreglo
+    public static void mergeSort(int[] arr, int left, int right) {
+        if (left < right) {
+            int middle = (left + right) / 2;
+
+            // Ordena la mitad izquierda
+            mergeSort(arr, left, middle);
+            // Ordena la mitad derecha
+            mergeSort(arr, middle + 1, right);
+
+            // Combina ambas mitades
+            merge(arr, left, middle, right);
+        }
+    }
+
+    // Combina dos subarreglos ordenados
+    private static void merge(int[] arr, int left, int middle, int right) {
+        int n1 = middle - left + 1;
+        int n2 = right - middle;
+
+        // Arreglos temporales
+        int[] L = new int[n1];
+        int[] R = new int[n2];
+
+        // Copia los datos a los arreglos temporales
+        for (int i = 0; i < n1; i++)
+            L[i] = arr[left + i];
+        for (int j = 0; j < n2; j++)
+            R[j] = arr[middle + 1 + j];
+
+        // Mezcla los arreglos temporales en el original
+        int i = 0, j = 0, k = left;
+        while (i < n1 && j < n2) {
+            arr[k++] = (L[i] <= R[j]) ? L[i++] : R[j++];
+        }
+
+        // Copia los elementos restantes
+        while (i < n1) arr[k++] = L[i++];
+        while (j < n2) arr[k++] = R[j++];
+    }
+
+    // Ejemplo de uso
+    public static void main(String[] args) {
+        int[] arr = {54, 26, 93, 17, 77, 31, 44, 55, 20};
+        mergeSort(arr, 0, arr.length - 1);
+
+        for (int n : arr) {
+            System.out.print(n + " ");
+        }
+    }
+}
+
+```
