@@ -52,7 +52,9 @@ Se describe el algoritmo clásico de multiplicación de matrices con complejidad
 Reduce la cantidad de multiplicaciones necesarias.
 
 Aplica técnicas de divide y vencerás para combinar submatrices.
-
+  
+<img width="403" height="139" alt="image" src="https://github.com/user-attachments/assets/aaeeccea-d338-43b1-b4ec-2ce6c53e9e4a" />
+  
 ### 6. Exponenciación
 Aplicación del paradigma divide y vencerás al problema de calcular potencias de manera eficiente. Se muestra cómo reducir el número de multiplicaciones mediante exponenciación binaria:
 
