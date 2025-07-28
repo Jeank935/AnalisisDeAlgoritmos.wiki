@@ -48,6 +48,8 @@ Se incluye una demostración de Kruskal con implementación en Java y ejercicios
 Un grafo dirigido está compuesto por un conjunto de vértices y un conjunto de arcos (pares ordenados de vértices). En cada arco, uno de los vértices actúa como origen (cola) y el otro como destino (cabeza).
 
 Se presentan distintas formas de representación de grafos dirigidos y ejercicios prácticos para su análisis.
+  
+<img width="478" height="215" alt="image" src="https://github.com/user-attachments/assets/a071a784-d45d-488e-995a-a94487f0743f" />
 
 
 
