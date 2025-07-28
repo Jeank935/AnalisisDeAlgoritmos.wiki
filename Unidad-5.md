@@ -116,3 +116,55 @@ public class MergeSort {
 }
 
 ```
+# QUICKSORT
+
+```java
+public class QuickSort {
+
+    // Método principal de ordenación
+    public static void quickSort(int[] arr, int low, int high) {
+        if (low < high) {
+            // Encuentra la posición del pivote
+            int pi = partition(arr, low, high);
+
+            // Ordena elementos antes y después del pivote
+            quickSort(arr, low, pi - 1);
+            quickSort(arr, pi + 1, high);
+        }
+    }
+
+    // Método para particionar el arreglo
+    private static int partition(int[] arr, int low, int high) {
+        int pivot = arr[high]; // Usamos el último elemento como pivote
+        int i = low - 1; // Índice del menor elemento
+
+        for (int j = low; j < high; j++) {
+            if (arr[j] <= pivot) {
+                i++;
+                // Intercambia arr[i] y arr[j]
+                int temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+        }
+
+        // Coloca el pivote en su posición correcta
+        int temp = arr[i + 1];
+        arr[i + 1] = arr[high];
+        arr[high] = temp;
+
+        return i + 1;
+    }
+
+    // Ejemplo de uso
+    public static void main(String[] args) {
+        int[] arr = {6, 2, 3, 8, 11, 9, 1, 10, 5, 7, 5, 4, 12};
+        quickSort(arr, 0, arr.length - 1);
+
+        for (int n : arr) {
+            System.out.print(n + " ");
+        }
+    }
+}
+
+```
