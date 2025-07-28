@@ -31,6 +31,23 @@ No aplicables a todos los problemas de optimización.
 La elección óptima local puede no conducir a una solución global óptima.
 
 Es difícil definir una función de selección que garantice decisiones correctas.
+# 2. Grafos No Dirigidos
+Árbol de Recubrimiento Mínimo (Minimum Spanning Tree - MST)
+Un árbol de recubrimiento es un subgrafo que conecta todos los vértices de un grafo no dirigido, sin formar ciclos, utilizando el menor peso total posible.
+
+Aplicaciones: Diseño de redes de comunicación y distribución.
+
+## Algoritmos Principales:
+### Algoritmo de Kruskal: Selecciona las aristas de menor peso en orden creciente, evitando ciclos hasta conectar todos los vértices.
+
+### Algoritmo de Prim: Parte desde un vértice y expande el árbol incluyendo la arista de menor peso que conecta un nuevo vértice.
+
+Se incluye una demostración de Kruskal con implementación en Java y ejercicios prácticos para aplicar ambos algoritmos.
+
+# 3. Grafos Dirigidos
+Un grafo dirigido está compuesto por un conjunto de vértices y un conjunto de arcos (pares ordenados de vértices). En cada arco, uno de los vértices actúa como origen (cola) y el otro como destino (cabeza).
+
+Se presentan distintas formas de representación de grafos dirigidos y ejercicios prácticos para su análisis.
 
 
 
